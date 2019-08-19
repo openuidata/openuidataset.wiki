@@ -9,6 +9,8 @@ This page contains the list of desktop software that we want to capture to the O
   * Notepad
   * Wordpad
   * Open Office Writer
+    * Planning to capture: 4.1.6 - Qentinel
+
   * Open Office Calc
   * Libre Office Writer
   * Libre Office Calc
